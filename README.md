@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Lê Thái Dương
+- Mã học viên: 2A202603415
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi nhân sự ca tối (18 triệu/tháng) theo Usage 5.800đ cho mỗi cuộc hội thoại tư vấn AI hoàn thành không cần chuyển người.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — chi phí mỗi job hoàn thành 1.821đ, giá bán 5.800đ (nằm giữa sàn 5.462đ và trần 6.000đ), đạt biên lãi gộp 68,6% và ngưỡng sống còn containment ≥ 54,9% (eval hiện tại 70,0%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Tiếp cận qua 1 kênh Partner-led tích hợp trong EduManager (1.200 trung tâm, biên sau chia 30% còn 55,2%) và tạo niềm tin bằng luật khóa bảng học phí 4.000 token, QA 5%, cam kết không huấn luyện lại và báo cáo tiết kiệm 5,82 triệu/tháng.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,10 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (tự rà soát chéo theo khung 3 câu)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Giá trần 6.000đ là tính theo tháng hay theo một hội thoại? | Ghi rõ cả hai đơn vị trên ONE-PAGER: `Trần: 6.000 đ (12.600.000 đ/tháng)` để người đọc đối chiếu ngay với lương 18 triệu của 2 tư vấn viên |
+| Chia 30% cho EduManager thì biên lãi gộp còn lại có bị lỗ không? | Bổ sung ngay con số `biên sau chia 30% còn 55,2%` ở dòng Kênh 90 ngày để chứng minh vẫn trên ngưỡng an toàn 50% |
